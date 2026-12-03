@@ -56,7 +56,7 @@ choices.forEach(item => item.addEventListener('change',refreshSelection));
 schedule.addEventListener('click', () => {
   const items = selected();
   if (!items.length) return;
-  const message = 'Olá! Gostaria de agendar um horário para: ' + list.format(items.map(item=>item.value)) + '.';
+  const message = 'Olá! Gostaria de agendar um horário para ' + list.format(items.map(item=>item.value)) + '. Quais horários estão disponíveis?';
   document.getElementById('message').textContent = message;
   document.getElementById('whatsapp').href = 'https://wa.me/?text=' + encodeURIComponent(message);
   document.getElementById('whatsapp-dialog').showModal();
